@@ -12,6 +12,10 @@ A collection of "GOD'S PROMISE" wallpapers in multiple color variations and reso
 
 Each folder includes 4K, 1440p, and phone versions.
 
+## Reference
+
+- [`caelus.png`](./caelus.png) — reference wallpaper
+
 ## Credits
 
 Inspired by [dacctal](https://github.com/dacctal)'s wallpaper.
